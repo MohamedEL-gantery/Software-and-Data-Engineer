@@ -1,0 +1,28 @@
+{
+  "name": "brands-data-pipeline",
+  "version": "1.0.0",
+  "description": "Brand data transformation, seeding, and export using Mongoose",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "import": "tsx src/scripts/import-brands.ts",
+    "transform": "tsx src/scripts/transform-brands.ts",
+    "seed": "tsx src/scripts/seed-brands.ts",
+    "export": "tsx src/scripts/export-brands.ts",
+    "pipeline": "npm run import && npm run transform && npm run seed && npm run export",
+    "generate-seed-doc": "tsx src/scripts/generate-seed-documentation.ts"
+  },
+  "keywords": ["mongoose", "mongodb", "brands"],
+  "license": "MIT",
+  "dependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "dotenv": "^16.5.0",
+    "mongoose": "^8.15.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
